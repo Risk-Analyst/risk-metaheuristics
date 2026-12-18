@@ -2,7 +2,7 @@
 
 **Nature-inspired optimisation of risk-response portfolios.** It uses Genetic Algorithm, Ant Colony, Grey Wolf and Particle Swarm, benchmarked against the exact optimum.
 
-[![tests](https://github.com/CyberSecurityDeveloper/risk-metaheuristics/actions/workflows/tests.yml/badge.svg)](https://github.com/CyberSecurityDeveloper/risk-metaheuristics/actions/workflows/tests.yml)
+[![tests](https://github.com/Risk-Analyst/risk-metaheuristics/actions/workflows/tests.yml/badge.svg)](https://github.com/Risk-Analyst/risk-metaheuristics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Topic](https://img.shields.io/badge/AI%20for%20Risk-metaheuristics-orange)
@@ -40,7 +40,7 @@ Constraint handling: a static penalty that guarantees **every feasible plan rank
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/CyberSecurityDeveloper/risk-metaheuristics.git
+git clone https://github.com/Risk-Analyst/risk-metaheuristics.git
 cd risk-metaheuristics
 pip install -r requirements.txt
 ```
@@ -78,7 +78,7 @@ Use your own register in the same format.
 ## 🗺️ Roadmap
 
 - [ ] Multi-objective version (cost vs. exposure Pareto front, NSGA-II / MOGWO)
-- [ ] Risk interdependencies (link to [risk-network-sna](https://github.com/CyberSecurityDeveloper/risk-network-sna))
+- [ ] Risk interdependencies (link to [risk-network-sna](https://github.com/Risk-Analyst/risk-network-sna))
 - [ ] Whale Optimization Algorithm and Harris Hawks
 - [ ] Streamlit UI
 
