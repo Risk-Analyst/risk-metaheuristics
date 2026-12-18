@@ -24,10 +24,14 @@ def ant_colony(
 ) -> Result:
     rng = np.random.default_rng(seed)
     n = problem.n_risks
+    # Lagrangian-style heuristic: money is priced at lam (exposure units per k$),
+    # an estimate of the budget's shadow price, so eta trades residual exposure
+    # against cost on a common scale. Normalised per risk to keep beta scale-free.
+    lam = sum(e.max() - e.min() for e in problem.exposures) / max(sum(c.max() for c in problem.costs), 1e-9)
     eta = []
     for c, e in zip(problem.costs, problem.exposures):
-        reduction = e.max() - e
-        eta.append((reduction + 1e-3 * e.max() + 1e-9) / (c + 1.0))
+        h = 1.0 / (e + lam * c + 1e-9)
+        eta.append(h / h.max())
     tau = [np.ones_like(h) for h in eta]
     tau_max, tau_min = 1.0, 0.01
 
@@ -53,7 +57,9 @@ def ant_colony(
         it_best = ants[int(np.argmin(vals))]
 
         # Evaporate, then deposit on iteration-best and global-best (MMAS style).
-        deposit = 1.0 / (1.0 + tracker.value)
+        # The deposit is scale-free (relative to tau_max) so learning does not
+        # vanish when exposures are large.
+        deposit = rho * tau_max
         for i in range(n):
             tau[i] *= 1.0 - rho
             tau[i][it_best[i]] += deposit
