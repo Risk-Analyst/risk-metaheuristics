@@ -1,0 +1,16 @@
+risk_id,risk,response,cost,residual_exposure
+R01,Key supplier delivery delay,Transfer - penalty clause,8.0,21.0
+R02,Ransomware attack on ERP,Transfer - cyber insurance,12.0,10.0
+R03,Scope creep from stakeholders,Avoid - fixed-scope contract,14.0,4.5
+R04,Loss of key personnel,Accept,0.0,18.0
+R05,Currency exchange fluctuation,Transfer - FX hedging,9.0,7.5
+R06,Regulatory non-compliance (data privacy),Accept,0.0,18.0
+R07,Cost estimate inaccuracy,Mitigate - Monte Carlo + reserves,12.0,7.0
+R08,Integration failure with legacy systems,Mitigate - proof of concept,11.0,11.0
+R09,Extreme weather disrupting site work,Transfer - parametric insurance,6.0,5.25
+R10,AI model bias in credit decisions,Mitigate - fairness testing,13.0,10.5
+R11,Contractor insolvency,Transfer - performance bond,7.0,3.75
+R12,Model drift in demand forecasting,Mitigate - drift monitoring,8.0,8.0
+R13,Inadequate user adoption,Mitigate - change management,10.0,7.0
+R14,Third-party data breach,Transfer - contractual indemnity,5.0,8.0
+R15,Permit approval delay,Mitigate - early engagement with authority,5.0,9.0
