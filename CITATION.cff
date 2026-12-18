@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "risk-metaheuristics: Nature-inspired optimisation of risk-response portfolios"
+version: 0.1.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/CyberSecurityDeveloper/risk-metaheuristics"
+authors:
+  - family-names: Khatibpour
+    given-names: Mohammad Sadegh
+    orcid: "https://orcid.org/0009-0007-4285-3035"
+keywords:
+  - risk management
+  - risk response
+  - metaheuristics
+  - genetic algorithm
+  - ant colony optimization
+  - grey wolf optimizer
+  - particle swarm optimization

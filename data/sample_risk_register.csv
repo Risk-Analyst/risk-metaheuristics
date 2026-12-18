@@ -1,0 +1,49 @@
+risk_id,risk_name,category,option,cost,residual_probability,residual_impact
+R01,Key supplier delivery delay,Supply Chain,Accept,0,0.60,70
+R01,Key supplier delivery delay,Supply Chain,Mitigate - dual sourcing,18,0.30,60
+R01,Key supplier delivery delay,Supply Chain,Transfer - penalty clause,8,0.60,35
+R01,Key supplier delivery delay,Supply Chain,Avoid - local supplier,35,0.10,40
+R02,Ransomware attack on ERP,Cyber,Accept,0,0.25,95
+R02,Ransomware attack on ERP,Cyber,Mitigate - EDR and backups,22,0.08,60
+R02,Ransomware attack on ERP,Cyber,Transfer - cyber insurance,12,0.25,40
+R02,Ransomware attack on ERP,Cyber,Mitigate - zero trust program,45,0.04,45
+R03,Scope creep from stakeholders,Project,Accept,0,0.70,40
+R03,Scope creep from stakeholders,Project,Mitigate - change control board,6,0.35,35
+R03,Scope creep from stakeholders,Project,Avoid - fixed-scope contract,14,0.15,30
+R04,Loss of key personnel,People,Accept,0,0.30,60
+R04,Loss of key personnel,People,Mitigate - knowledge transfer,10,0.30,30
+R04,Loss of key personnel,People,Mitigate - retention bonus,20,0.10,55
+R05,Currency exchange fluctuation,Financial,Accept,0,0.50,55
+R05,Currency exchange fluctuation,Financial,Transfer - FX hedging,9,0.50,15
+R05,Currency exchange fluctuation,Financial,Avoid - local currency contracts,16,0.10,20
+R06,Regulatory non-compliance (data privacy),Compliance,Accept,0,0.20,90
+R06,Regulatory non-compliance (data privacy),Compliance,Mitigate - DPO and audit,15,0.07,70
+R06,Regulatory non-compliance (data privacy),Compliance,Mitigate - privacy by design,28,0.03,60
+R07,Cost estimate inaccuracy,Project,Accept,0,0.55,50
+R07,Cost estimate inaccuracy,Project,Mitigate - parametric estimation,7,0.35,40
+R07,Cost estimate inaccuracy,Project,Mitigate - Monte Carlo + reserves,12,0.20,35
+R08,Integration failure with legacy systems,Technical,Accept,0,0.45,65
+R08,Integration failure with legacy systems,Technical,Mitigate - proof of concept,11,0.20,55
+R08,Integration failure with legacy systems,Technical,Avoid - API middleware,30,0.05,40
+R09,Extreme weather disrupting site work,Environmental,Accept,0,0.35,45
+R09,Extreme weather disrupting site work,Environmental,Transfer - parametric insurance,6,0.35,15
+R09,Extreme weather disrupting site work,Environmental,Mitigate - schedule buffer,9,0.35,25
+R10,AI model bias in credit decisions,AI Governance,Accept,0,0.40,85
+R10,AI model bias in credit decisions,AI Governance,Mitigate - fairness testing,13,0.15,70
+R10,AI model bias in credit decisions,AI Governance,Mitigate - human-in-the-loop review,24,0.06,60
+R10,AI model bias in credit decisions,AI Governance,Avoid - rule-based fallback,38,0.02,50
+R11,Contractor insolvency,Financial,Accept,0,0.15,80
+R11,Contractor insolvency,Financial,Transfer - performance bond,7,0.15,25
+R11,Contractor insolvency,Financial,Mitigate - financial due diligence,4,0.07,75
+R12,Model drift in demand forecasting,AI Governance,Accept,0,0.50,45
+R12,Model drift in demand forecasting,AI Governance,Mitigate - drift monitoring,8,0.20,40
+R12,Model drift in demand forecasting,AI Governance,Mitigate - scheduled retraining,15,0.10,35
+R13,Inadequate user adoption,Organizational,Accept,0,0.45,40
+R13,Inadequate user adoption,Organizational,Mitigate - change management,10,0.20,35
+R13,Inadequate user adoption,Organizational,Mitigate - training program,7,0.30,30
+R14,Third-party data breach,Cyber,Accept,0,0.20,75
+R14,Third-party data breach,Cyber,Mitigate - vendor risk assessment,9,0.10,70
+R14,Third-party data breach,Cyber,Transfer - contractual indemnity,5,0.20,40
+R15,Permit approval delay,Compliance,Accept,0,0.40,50
+R15,Permit approval delay,Compliance,Mitigate - early engagement with authority,5,0.20,45
+R15,Permit approval delay,Compliance,Avoid - pre-approved design,20,0.05,40
