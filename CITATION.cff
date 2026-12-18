@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "risk-metaheuristics: Nature-inspired optimisation of risk-response portfolios"
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/Risk-Analyst/risk-metaheuristics"
